@@ -1,0 +1,76 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes blink {
+  40% {
+    opacity: 0.6;
+  }
+}
+
+.blinking {
+  animation: blink 2s step-start infinite;
+}
+.blur {
+  filter: blur(4px); /* Adjust the blur intensity as needed */
+  pointer-events: none; /* Prevent interactions with blurred content */
+}
+.loading-overlay {
+  position: fixed; /* Cover the entire viewport */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+  backdrop-filter: blur(5px); /* Blurring effect */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the circular progress */
+  z-index: 1000; /* Ensure it's on top of other content */
+}
+
+.content.blurred {
+  filter: blur(10px); /* Apply blur to the entire content */
+  transition: filter 0.3s ease; /* Smooth transition */
+}
+
+#summaryhead5 {
+  font-size: 1.3rem;
+  font-family: "Times New Roman", Times, serif;
+  padding: 10px;
+}

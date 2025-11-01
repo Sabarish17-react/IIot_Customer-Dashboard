@@ -1,0 +1,28 @@
+.leaflet-container {
+  position: absolute;
+
+  height: 100%;
+  width: 98.3%;
+}
+#root {
+  width: 100%;
+  height: 100%;
+}
+#map-wrapper {
+  position: relative;
+  width: 75%;
+  height: 100%;
+}
+.custom-marker {
+  width: 32px; /* Adjust the size as needed */
+  height: 32px;
+  border-radius: 50%;
+}
+
+.custom-markerred {
+  background: red; /* Set the color for the red marker */
+}
+
+.custom-markerblue {
+  background: blue; /* Set the color for the blue marker */
+}
